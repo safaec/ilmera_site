@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#F4EAD5" />
+<title>ILMERA | Réserver un entretien-conseil gratuit</title>
+<meta name="description" content="Réservez votre entretien-conseil gratuit de 30 minutes : audit rapide de vos besoins, recommandation du bundle adapté à votre métier, vérification du financement OPCO. Sans engagement." />
+<link rel="stylesheet" href="../styles.css" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+</head>
+<body>
+
+<a href="#main" class="skip" style="position:absolute;left:-9999px;">Aller au contenu</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="../index.html" class="brand"><span class="dot"></span>ILMERA</a>
+    <nav class="nav-links">
+      <a class="link" href="../index.html#offre">L'offre</a>
+      <a class="link" href="../formations/index.html">Catalogue</a>
+      <a class="link" href="../index.html#methode">La méthode</a>
+      <a class="link" href="../index.html#formatrice">La formatrice</a>
+      <a class="btn btn-primary nav-cta" href="#reserver" data-booking>Réserver un entretien</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu">
+  <a href="../index.html#offre">L'offre</a>
+  <a href="../formations/index.html">Catalogue</a>
+  <a href="../index.html#methode">La méthode</a>
+  <a href="../index.html#formatrice">La formatrice</a>
+  <a class="btn btn-primary" href="#reserver" data-booking>Réserver mon entretien-conseil</a>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero page-hero" id="hero" data-screen-label="Hero entretien-conseil">
+  <canvas id="neural"></canvas>
+  <div class="hero-glow g1"></div>
+  <div class="hero-glow g2"></div>
+  <div class="wrap page-hero-inner">
+    <p class="eyebrow reveal">Entretien-conseil</p>
+    <h1 class="reveal d1">30 minutes pour trouver la bonne formation pour votre métier.</h1>
+    <p class="kicker reveal d2">L'IA sans approximation.</p>
+    <p class="lead reveal d2">Un échange en visio avec la formatrice — pas un appel commercial. Vous repartez avec une recommandation claire, que vous vous inscriviez ou non.</p>
+    <ul class="hero-points reveal d3">
+      <li>Gratuit</li>
+      <li>30 minutes</li>
+      <li>Sans engagement</li>
+    </ul>
+    <div class="hero-cta reveal d3">
+      <a class="btn btn-primary" href="#reserver" data-booking>Choisir un créneau <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMMENT ÇA SE PASSE — 3 ÉTAPES ============ -->
+<section class="section grid-bg" data-screen-label="Comment ça se passe">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow reveal">Comment ça se passe</p>
+      <h2 class="h2 reveal d1">Trois étapes, rien de plus.</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal">
+        <h3>30 minutes en visio</h3>
+        <p>Vous choisissez un créneau ci-dessous. L'entretien se fait en visio, directement avec Safae — la formatrice, pas un commercial.</p>
+      </li>
+      <li class="step reveal d1">
+        <h3>Audit rapide de vos besoins</h3>
+        <p>On fait le point sur votre métier, votre usage actuel de l'IA et ce qui vous bloque. Vous repartez avec une recommandation de parcours adaptée.</p>
+      </li>
+      <li class="step reveal d2">
+        <h3>Vérification du financement</h3>
+        <p>On vérifie ensemble votre éligibilité OPCO et les démarches concrètes. Sans engagement : la décision vous appartient, après l'entretien.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ RÉSERVATION ============ -->
+<section class="section" id="reserver" data-screen-label="Réservation">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow reveal">Réserver</p>
+      <h2 class="h2 reveal d1">Choisissez votre créneau.</h2>
+      <p class="lead reveal d2">Gratuit, 30 minutes, sans engagement.</p>
+    </div>
+
+    <!-- Calendly — réservation en ligne -->
+    <div class="booking-wrap reveal d1">
+      <div class="calendly-inline-widget" data-url="https://calendly.com/bonjour-ilmera?hide_gdpr_banner=1&background_color=fbf5e8&text_color=221c14&primary_color=7e2b22" style="min-width:320px;height:720px;"></div>
+    </div>
+    <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+    <noscript>
+      <p class="cta-note">JavaScript est désactivé. <a href="https://calendly.com/bonjour-ilmera" target="_blank" rel="noopener" style="color:var(--clay-deep)">Ouvrir l'agenda Calendly</a> pour choisir un créneau.</p>
+    </noscript>
+
+    <p class="cta-note reveal d2">Une question avant de réserver ? <a href="mailto:bonjour@ilmera.fr" style="color:var(--clay-deep)">bonjour@ilmera.fr</a></p>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand-col">
+        <div class="brand"><span class="dot"></span>ILMERA</div>
+        <div class="tag">L'IA sans approximation.</div>
+        <p class="footer-desc">Organisme de formation certifié Qualiopi. Apprendre à contrôler ce que l'IA produit — vérifier, structurer, décider — avec la rigueur d'un audit.</p>
+      </div>
+      <div class="footer-cols">
+        <nav class="footer-col" aria-label="Navigation">
+          <h5 class="footer-h">Navigation</h5>
+          <a href="../index.html#offre">L'offre</a>
+          <a href="../formations/index.html">Catalogue</a>
+          <a href="../index.html#formatrice">La formatrice</a>
+          <a href="../entretien-conseil/index.html" data-booking>Réserver un entretien</a>
+        </nav>
+        <nav class="footer-col" aria-label="Légal et éthique">
+          <h5 class="footer-h">Légal &amp; éthique</h5>
+          <button type="button" class="footer-legal" data-legal="privacy">Politique de confidentialité</button>
+          <button type="button" class="footer-legal" data-legal="terms">Mentions légales</button>
+          <a href="/checklist/">Checklist gratuite</a>
+          <a href="https://www.linkedin.com/in/chguarsafae/" target="_blank" rel="noopener">LinkedIn</a>
+          <span class="footer-no-track">Aucun tracker marketing</span>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Ilmera — Tous droits réservés.</span>
+      <span>Ingénierie rigoureuse de l'usage professionnel de l'IA.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../app.js"></script>
+</body>
+</html>

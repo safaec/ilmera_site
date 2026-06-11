@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#F4EAD5" />
+<meta name="robots" content="noindex" />
+<title>ILMERA | Merci — votre checklist arrive</title>
+<meta name="description" content="Merci. Votre checklist de l'auditeur vous est envoyée par email." />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<a href="#main" class="skip" style="position:absolute;left:-9999px;">Aller au contenu</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="brand"><span class="dot"></span>ILMERA</a>
+    <nav class="nav-links">
+      <a class="link" href="index.html#offre">L'offre</a>
+      <a class="link" href="formations/index.html">Catalogue</a>
+      <a class="link" href="index.html#methode">La méthode</a>
+      <a class="link" href="index.html#formatrice">La formatrice</a>
+      <a class="btn btn-primary nav-cta" href="entretien-conseil/index.html" data-booking>Réserver un entretien</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu">
+  <a href="index.html#offre">L'offre</a>
+  <a href="formations/index.html">Catalogue</a>
+  <a href="index.html#methode">La méthode</a>
+  <a href="index.html#formatrice">La formatrice</a>
+  <a class="btn btn-primary" href="entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil</a>
+</div>
+
+<main id="main">
+<section class="section merci-hero" data-thank-you data-screen-label="Merci">
+  <div class="wrap">
+    <span class="merci-icon reveal" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+    </span>
+    <p class="eyebrow center reveal">C'est envoyé</p>
+    <h1 class="display reveal d1" id="thank-you-greeting">Merci. Vérifiez votre boîte mail dans les 2 minutes.</h1>
+    <p class="lead reveal d2" id="thank-you-follow-up">Votre checklist de l'auditeur vous est envoyée par email, avec un lien de téléchargement direct.</p>
+    <p class="reveal d2" style="color:var(--ink-3);font-size:.95rem">Pas reçu sous quelques minutes ? Pensez à vérifier vos spams, ou écrivez-moi à <a href="mailto:bonjour@ilmera.fr" style="color:var(--clay-deep)">bonjour@ilmera.fr</a>.</p>
+    <div class="merci-actions reveal d3">
+      <a class="btn btn-primary" href="entretien-conseil/index.html" data-booking>Réserver un entretien-conseil <span class="arr">→</span></a>
+      <a class="btn btn-ghost" href="index.html">Retour à l'accueil</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand-col">
+        <div class="brand"><span class="dot"></span>ILMERA</div>
+        <div class="tag">L'IA sans approximation.</div>
+        <p class="footer-desc">Organisme de formation certifié Qualiopi. Apprendre à contrôler ce que l'IA produit — vérifier, structurer, décider — avec la rigueur d'un audit.</p>
+      </div>
+      <div class="footer-cols">
+        <nav class="footer-col" aria-label="Navigation">
+          <h5 class="footer-h">Navigation</h5>
+          <a href="index.html#offre">L'offre</a>
+          <a href="formations/index.html">Catalogue</a>
+          <a href="index.html#formatrice">La formatrice</a>
+          <a href="entretien-conseil/index.html" data-booking>Réserver un entretien</a>
+        </nav>
+        <nav class="footer-col" aria-label="Légal et éthique">
+          <h5 class="footer-h">Légal &amp; éthique</h5>
+          <button type="button" class="footer-legal" data-legal="privacy">Politique de confidentialité</button>
+          <button type="button" class="footer-legal" data-legal="terms">Mentions légales</button>
+          <a href="/checklist/">Checklist gratuite</a>
+          <a href="https://www.linkedin.com/in/chguarsafae/" target="_blank" rel="noopener">LinkedIn</a>
+          <span class="footer-no-track">Aucun tracker marketing</span>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Ilmera — Tous droits réservés.</span>
+      <span>Ingénierie rigoureuse de l'usage professionnel de l'IA.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

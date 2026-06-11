@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#F4EAD5" />
+<title>ILMERA | La checklist de l'auditeur</title>
+<meta name="description" content="Recevez gratuitement la checklist de l'auditeur : les 5 vérifications à faire avant de valider un résultat IA dans votre PME." />
+<meta property="og:title" content="ILMERA | La checklist de l'auditeur" />
+<meta property="og:description" content="Un résultat IA qui a l'air bon n'est pas un résultat validé. Recevez la checklist de l'auditeur en échange de votre email." />
+<meta property="og:type" content="website" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+<a href="#main" class="skip" style="position:absolute;left:-9999px;">Aller au contenu</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="../index.html" class="brand"><span class="dot"></span>ILMERA</a>
+    <nav class="nav-links">
+      <a class="link" href="../index.html#offre">L'offre</a>
+      <a class="link" href="../formations/index.html">Catalogue</a>
+      <a class="link" href="../index.html#methode">La méthode</a>
+      <a class="link" href="../index.html#formatrice">La formatrice</a>
+      <a class="btn btn-primary nav-cta" href="../entretien-conseil/index.html" data-booking>Réserver un entretien</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu">
+  <a href="../index.html#offre">L'offre</a>
+  <a href="../formations/index.html">Catalogue</a>
+  <a href="../index.html#methode">La méthode</a>
+  <a href="../index.html#formatrice">La formatrice</a>
+  <a class="btn btn-primary" href="../entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil</a>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO + FORMULAIRE ============ -->
+<section class="hero page-hero home-hero" id="hero" data-screen-label="Hero checklist">
+  <canvas id="neural"></canvas>
+  <div class="hero-glow g1"></div>
+  <div class="hero-glow g2"></div>
+  <div class="wrap page-hero-inner">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">Lead magnet · PDF gratuit</p>
+        <h1 class="display reveal d1">L'IA, sans jargon. Sans y passer vos journées.</h1>
+        <p class="kicker reveal d2">La checklist de l'auditeur.</p>
+        <p class="lead reveal d2">Un résultat IA qui a l'air bon n'est pas un résultat validé. Recevez gratuitement ma checklist : les 5 vérifications à faire avant de publier, signer ou diffuser quoi que ce soit sorti d'une IA.</p>
+        <ul class="hero-points reveal d3">
+          <li>Applicable cet après-midi</li>
+          <li>Écrit pour des non-techniciens</li>
+          <li>Conçu pour protéger votre entreprise</li>
+        </ul>
+      </div>
+
+      <aside class="hero-panel capture-shell reveal d3" aria-label="Recevoir la checklist">
+        <p class="offer-chip">PDF gratuit · 5 pages · lecture en 7 min</p>
+        <form class="capture-form" novalidate data-form-context="hero">
+          <h2 class="form-title">Recevez la checklist</h2>
+          <p class="form-intro">Je vous l'envoie par email avec un lien de téléchargement direct.</p>
+          <div class="field-row">
+            <div class="field">
+              <label for="first-name-hero">Prénom</label>
+              <input id="first-name-hero" name="firstName" type="text" autocomplete="given-name" />
+            </div>
+            <div class="field">
+              <label for="email-hero">Email professionnel *</label>
+              <input id="email-hero" name="email" type="email" inputmode="email" autocomplete="email" required aria-describedby="email-help-hero" />
+              <p class="field-help" id="email-help-hero">Votre guide sera envoyé à cette adresse.</p>
+            </div>
+          </div>
+          <fieldset class="consent-group">
+            <legend>Consentement</legend>
+            <label class="check-row">
+              <input type="checkbox" name="consentProduct" required />
+              <span><strong>Obligatoire</strong> : j'accepte de recevoir la checklist par email.</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" name="consentMarketing" />
+              <span><strong>Facultatif</strong> : j'accepte de recevoir les communications d'Ilmera (posts hebdo IA pour dirigeants de PME et annonces de formations).</span>
+            </label>
+          </fieldset>
+          <p class="legal-note">Vos coordonnées sont utilisées uniquement pour vous envoyer la checklist et, si vous l'avez accepté, les communications hebdomadaires. Désabonnement en un clic. <button type="button" class="legal-inline" data-legal="privacy">Voir la politique de confidentialité</button>.</p>
+          <button class="btn btn-primary" type="submit">Recevoir la checklist <span class="arr">→</span></button>
+          <p class="form-feedback" aria-live="polite"></p>
+        </form>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CE QUE CONTIENT LA CHECKLIST ============ -->
+<section class="section grid-bg" id="contenu" data-screen-label="Contenu">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow reveal">Le filtre à appliquer avant de valider un output IA</p>
+      <h2 class="h2 reveal d1">Ce que contient la checklist.</h2>
+      <p class="lead reveal d2">L'IA vous donne une réponse en 10 secondes. Elle a l'air propre. Mais elle peut être fausse, inventée, à côté du sujet, ou légalement risquée sans que rien ne vous alerte. Cette checklist est le filtre que j'applique avant de valider n'importe quel output IA.</p>
+    </div>
+    <div class="prog-grid">
+      <article class="prog-card reveal"><span class="bnum">01</span><h3>Le test des faits</h3><p>Repérez un chiffre inventé ou une source imaginée avant qu'il ne devienne un problème.</p></article>
+      <article class="prog-card reveal d1"><span class="bnum">02</span><h3>Le test de la pertinence</h3><p>Distinguez un texte générique d'un résultat vraiment utile dans votre contexte métier.</p></article>
+      <article class="prog-card reveal"><span class="bnum">03</span><h3>Le test de la confidentialité</h3><p>Voyez quelle donnée peut être transmise, et comment anonymiser en moins de 30 secondes.</p></article>
+      <article class="prog-card reveal d1"><span class="bnum">04</span><h3>Le test de la responsabilité</h3><p>Posez la question simple qui vous évite un risque public, commercial ou juridique.</p></article>
+    </div>
+    <p class="note-line reveal">5 pages, 5 tests, applicable dès cet après-midi sur n'importe quel output IA.</p>
+  </div>
+</section>
+
+<!-- ============ QUI JE SUIS ============ -->
+<section class="section" id="qui-suis-je" data-screen-label="Qui je suis">
+  <div class="wrap">
+    <div class="bio">
+      <div class="bio-photo reveal">
+        <div class="ph">portrait · safae-portrait.jpg</div>
+        <img src="/safae-portrait.jpg" alt="Portrait de Safae Chguar, fondatrice d'Ilmera" loading="lazy"
+             onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'" />
+        <span class="cap">Fondatrice d'Ilmera</span>
+      </div>
+      <div>
+        <p class="eyebrow reveal">Qui je suis</p>
+        <h2 class="reveal d1">Je suis Safae Chguar.</h2>
+        <p class="reveal d2">J'ai passé 10 ans en audit, contrôle financier et analyse de données. Mon métier : vérifier ce que les autres produisent. En passant à l'IA, mon réflexe d'auditrice m'a suivie.</p>
+        <p class="reveal d2">J'ai créé Ilmera parce que je voyais des dirigeants et leurs équipes essayer l'IA, obtenir du générique, et conclure : « ça ne marche pas pour nous. » Le vrai problème n'est jamais l'outil — c'est qu'on leur a vendu de la complexité quand ils cherchaient de la simplicité.</p>
+        <p class="reveal d3" style="color:var(--clay-deep);font-family:var(--serif);font-style:italic;font-size:1.25rem;line-height:1.4;max-width:46ch">« Des formations courtes, des cas d'usage concrets, des règles simples — applicables la semaine où vous les apprenez. »</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL (2e formulaire) ============ -->
+<section class="section cta-band" id="capture" data-screen-label="Récupérer le guide">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="eyebrow reveal">Récupérez votre guide</p>
+        <h2 class="h2 reveal d1">Récupérez votre checklist en 30 secondes.</h2>
+        <p class="lead reveal d2">Je vous l'envoie directement par email. Ensuite, libre à vous de rester seulement pour le PDF, ou de recevoir aussi mes contenus hebdomadaires.</p>
+      </div>
+      <div class="contact-panel reveal d2">
+        <form class="capture-form" novalidate data-form-context="footer">
+          <div class="field">
+            <label for="email-footer" style="color:var(--clay-soft)">Email professionnel *</label>
+            <input id="email-footer" name="email" type="email" inputmode="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="first-name-footer" style="color:var(--clay-soft)">Prénom</label>
+            <input id="first-name-footer" name="firstName" type="text" autocomplete="given-name" />
+          </div>
+          <fieldset class="consent-group">
+            <label class="check-row" style="color:rgba(241,231,210,.8)">
+              <input type="checkbox" name="consentProduct" required />
+              <span><strong>Obligatoire</strong> : j'accepte de recevoir la checklist par email.</span>
+            </label>
+            <label class="check-row" style="color:rgba(241,231,210,.8)">
+              <input type="checkbox" name="consentMarketing" />
+              <span><strong>Facultatif</strong> : j'accepte de recevoir les communications d'Ilmera.</span>
+            </label>
+          </fieldset>
+          <button class="btn btn-on-dark" type="submit">Recevoir la checklist <span class="arr">→</span></button>
+          <p class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand-col">
+        <div class="brand"><span class="dot"></span>ILMERA</div>
+        <div class="tag">L'IA sans approximation.</div>
+        <p class="footer-desc">Organisme de formation certifié Qualiopi. Apprendre à contrôler ce que l'IA produit — vérifier, structurer, décider — avec la rigueur d'un audit.</p>
+      </div>
+      <div class="footer-cols">
+        <nav class="footer-col" aria-label="Navigation">
+          <h5 class="footer-h">Navigation</h5>
+          <a href="../index.html#offre">L'offre</a>
+          <a href="../formations/index.html">Catalogue</a>
+          <a href="../index.html#formatrice">La formatrice</a>
+          <a href="../entretien-conseil/index.html" data-booking>Réserver un entretien</a>
+        </nav>
+        <nav class="footer-col" aria-label="Légal et éthique">
+          <h5 class="footer-h">Légal &amp; éthique</h5>
+          <button type="button" class="footer-legal" data-legal="privacy">Politique de confidentialité</button>
+          <button type="button" class="footer-legal" data-legal="terms">Mentions légales</button>
+          <a href="/checklist/">Checklist gratuite</a>
+          <a href="https://www.linkedin.com/in/chguarsafae/" target="_blank" rel="noopener">LinkedIn</a>
+          <span class="footer-no-track">Aucun tracker marketing</span>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Ilmera — Tous droits réservés.</span>
+      <span>Ingénierie rigoureuse de l'usage professionnel de l'IA.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ COOKIE BANNER ============ -->
+<div class="cookie-banner" id="cookie-banner" hidden>
+  <div class="cookie-inner">
+    <div>
+      <p class="cookie-title">Votre confidentialité reste votre décision.</p>
+      <p class="cookie-copy">Aucun tracker marketing sur ce site. Vous pouvez autoriser ou refuser les cookies de mesure d'audience (respectueux du RGPD).</p>
+    </div>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost-dark" type="button" data-cookie-action="decline">Refuser</button>
+      <button class="btn btn-on-dark" type="button" data-cookie-action="accept">Accepter</button>
+    </div>
+  </div>
+</div>
+
+<script src="../app.js"></script>
+</body>
+</html>
