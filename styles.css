@@ -2996,3 +2996,37 @@ ul.hero-points li::before {
 .merci-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 32px; }
 .legal-inline { background: none; border: none; padding: 0; font: inherit; color: var(--clay-deep); border-bottom: 1px solid rgba(126,43,34,.35); cursor: pointer; }
 .legal-inline:hover { border-bottom-color: var(--clay); }
+
+/* ============================================================
+   CORRECTIFS lisibilité + distinction cas réels
+   ============================================================ */
+
+/* "Le format" : titres de cartes lisibles (carte claire en section sombre) */
+.prog-card h3 { color: var(--ink); }
+.prog-card.spine h3 { color: var(--ink-on-dark); }
+
+/* FAQ sur fond sombre (pages bundle) : texte clair, pas gris-sur-gris */
+.dark .faq { border-top-color: var(--line-dark); }
+.dark .faq details { border-bottom-color: var(--line-dark); }
+.dark .faq summary { color: var(--ink-on-dark); }
+.dark .faq summary:hover { color: var(--clay-soft); }
+.dark .faq summary::after { color: var(--clay-soft); }
+.dark .faq .faq-answer { color: rgba(241,231,210,.74); }
+
+/* Section Financement & Qualiopi : moins de vide vertical */
+.qualiopi { padding-block: clamp(48px, 6vw, 88px); }
+.qual-badge { width: clamp(120px, 13vw, 150px); }
+
+/* Cas réels = références EXTERNES (presse/actualité), distinctes des cartes ILMERA */
+.case-card {
+  background: var(--cream-light);
+  border: 1px dashed rgba(126,43,34,.42);
+}
+.case-card:hover { border-style: dashed; border-color: rgba(126,43,34,.6); }
+.case-card .tag::before { content: "↗"; background: transparent; color: var(--clay); font-weight: 700; width: auto; height: auto; }
+.case-card::after {
+  content: "Cas réel documenté · source externe — non produit par ILMERA";
+  display: block; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line);
+  font-family: var(--mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--ink-3); line-height: 1.4;
+}

@@ -234,7 +234,7 @@
   }
 
   function build() {
-    const density = Math.min(78, Math.max(30, Math.floor((W * H) / 17000)));
+    const density = Math.min(130, Math.max(54, Math.floor((W * H) / 11000)));
     nodes = [];
     for (let i = 0; i < density; i++) {
       const big = Math.random() < 0.16;
@@ -250,7 +250,7 @@
     }
   }
 
-  const LINK = 150;       // link distance
+  const LINK = 165;       // link distance
   const LINK2 = LINK * LINK;
 
   function fire() {
@@ -293,7 +293,7 @@
         const dx = a.x - b.x, dy = a.y - b.y;
         const d2 = dx * dx + dy * dy;
         if (d2 < LINK2) {
-          const o = (1 - d2 / LINK2) * 0.16;
+          const o = (1 - d2 / LINK2) * 0.26;
           ctx.strokeStyle = `rgba(${COL.line},${o})`;
           ctx.lineWidth = 1;
           ctx.beginPath();
@@ -314,8 +314,8 @@
         ctx.beginPath(); ctx.arc(n.x, n.y, n.r * 6, 0, 7); ctx.fill();
       }
       ctx.fillStyle = n.big
-        ? `rgba(${COL.node},${0.65 + tw * 0.3})`
-        : `rgba(${COL.node2},${0.4 + tw * 0.25})`;
+        ? `rgba(${COL.node},${0.7 + tw * 0.3})`
+        : `rgba(${COL.node2},${0.55 + tw * 0.3})`;
       ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, 7); ctx.fill();
     }
 
