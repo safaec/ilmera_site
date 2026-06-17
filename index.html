@@ -1,450 +1,534 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#F4EAD5" />
-<title>ILMERA | Formations IA pour dirigeants, managers et leurs équipes</title>
-<meta name="description" content="4 formations en ligne pour les cadres et dirigeants de PME qui veulent maîtriser l'IA dans leur métier — avec la rigueur d'un audit. Marketing, Recrutement, Génération visuelle, Analyse de documents. Finançable OPCO." />
-<link rel="stylesheet" href="styles.css" />
-<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F4EAD5" />
+  <title>ILMERA | Formations IA pour dirigeants, managers et leurs équipes</title>
+  <meta name="description"
+    content="4 formations IA en direct (distanciel ou présentiel intra-entreprise) pour les cadres et dirigeants de PME qui veulent maîtriser l'IA dans leur métier — avec la rigueur d'un audit. Marketing, Recrutement, Génération visuelle, Analyse de documents. Cohortes de 8 max. Finançable OPCO." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 </head>
+
 <body>
 
-<a href="#main" class="skip" style="position:absolute;left:-9999px;">Aller au contenu</a>
+  <a href="#main" class="skip" style="position:absolute;left:-9999px;">Aller au contenu</a>
 
-<!-- ============ NAV ============ -->
-<header class="nav">
-  <div class="wrap nav-inner">
-    <a href="#hero" class="brand"><span class="dot"></span>ILMERA</a>
-    <nav class="nav-links">
-      <a class="link" href="#offre">L'offre</a>
-      <a class="link" href="formations/index.html">Catalogue</a>
-      <a class="link" href="#methode">La méthode</a>
-      <a class="link" href="#formatrice">La formatrice</a>
-      <a class="btn btn-primary nav-cta" href="entretien-conseil/index.html" data-booking>Réserver un entretien</a>
-    </nav>
-    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#hero" class="brand"><span class="dot"></span>ILMERA</a>
+      <nav class="nav-links">
+        <a class="link" href="#offre">L'offre</a>
+        <a class="link" href="formations/index.html">Catalogue</a>
+        <a class="link" href="#methode">La méthode</a>
+        <a class="link" href="#formatrice">La formatrice</a>
+        <a class="btn btn-primary nav-cta" href="entretien-conseil/index.html" data-booking>Réserver un entretien</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="mobile-menu">
+    <a href="#offre">L'offre</a>
+    <a href="formations/index.html">Catalogue</a>
+    <a href="#methode">La méthode</a>
+    <a href="#formatrice">La formatrice</a>
+    <a class="btn btn-primary" href="entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil</a>
   </div>
-</header>
-<div class="mobile-menu">
-  <a href="#offre">L'offre</a>
-  <a href="formations/index.html">Catalogue</a>
-  <a href="#methode">La méthode</a>
-  <a href="#formatrice">La formatrice</a>
-  <a class="btn btn-primary" href="entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil</a>
-</div>
 
-<main id="main">
+  <main id="main">
 
-<!-- ============ S1 · HERO ============ -->
-<section class="hero home-hero" id="hero" data-screen-label="Hero">
-  <canvas id="neural"></canvas>
-  <div class="hero-glow g1"></div>
-  <div class="hero-glow g2"></div>
-  <div class="wrap hero-inner">
-    <div class="hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow reveal">Formations IA pour dirigeants &amp; équipes de TPE/PME</p>
-        <h1 class="display reveal d1">Vous avez essayé l'IA. Le résultat était décevant. Vous avez arrêté.</h1>
-        <p class="kicker reveal d2">Ilmera. L'IA sans approximation.</p>
-        <p class="lead reveal d2">4 formations en ligne pour les cadres et dirigeants de PME qui veulent utiliser l'IA avec une méthode. En 1 semaine, vous apprenez à vérifier ce que l'IA produit, à structurer son usage pour votre métier, et à reprendre le contrôle sur ce qui sort.</p>
-        <ul class="hero-points reveal d3">
-          <li>Finançable par votre OPCO</li>
-          <li>100 % en ligne, à votre rythme</li>
-          <li>Certifié Qualiopi</li>
-        </ul>
-        <div class="hero-cta reveal d3">
-          <a class="btn btn-primary" href="entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil gratuit <span class="arr">→</span></a>
-          <a class="btn btn-ghost" href="checklist/index.html">Recevoir la checklist gratuite</a>
+    <!-- ============ S1 · HERO ============ -->
+    <section class="hero home-hero" id="hero" data-screen-label="Hero">
+      <canvas id="neural"></canvas>
+      <div class="hero-glow g1"></div>
+      <div class="hero-glow g2"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow reveal">Formations IA pour dirigeants &amp; équipes de TPE/PME</p>
+            <h1 class="display reveal d1">Comprendre l'IA. L'utiliser dans votre métier. Contrôler ce qu'elle produit.
+            </h1>
+            <p class="kicker reveal d2">ILMERA. L'IA sans approximation.</p>
+            <p class="lead reveal d2">4 formations métier au choix. Chacune : 2 jours en direct avec votre formatrice,
+              pour apprendre à contrôler ce que l'IA produit dans votre métier — pas seulement à l'utiliser.</p>
+            <div class="hero-cta reveal d3">
+              <a class="btn btn-primary" href="entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil
+                gratuit <span class="arr">→</span></a>
+              <a class="btn btn-ghost" href="checklist/index.html">Recevoir la checklist gratuite</a>
+            </div>
+            <p class="cta-note reveal d3">Gratuit · 30 min · Sans engagement</p>
+            <a class="link-tertiary reveal d4" href="#offre">Découvrir l'offre ↓</a>
+          </div>
+
+          <aside class="hero-panel reveal d3" aria-label="Résumé de l'offre">
+            <p class="offer-chip">4 bundles métier</p>
+            <h2 class="hero-panel-title">De débutant à autonome — sur n'importe quel outil IA.</h2>
+            <p>Vous partez de zéro : vous découvrez ce qu'est vraiment l'IA et comment l'utiliser dans votre métier —
+              bien au-delà du simple prompt. Vous manipulez plusieurs outils (ChatGPT, Claude, Midjourney…), mais
+              surtout vous comprenez ce qui se passe dessous. Résultat : un nouvel outil sort, vous êtes déjà capable de
+              l'utiliser. Et trois réflexes qui ne dépendent d'aucune interface : formuler, vérifier, détecter.</p>
+            <dl class="hero-facts">
+              <div>
+                <dt>Bundles</dt>
+                <dd>4 formations · 2 jours en direct · 2 200 € HT</dd>
+              </div>
+              <div>
+                <dt>Métiers</dt>
+                <dd>Marketing · Recrutement · Visuel · Documents</dd>
+              </div>
+              <div>
+                <dt>Format</dt>
+                <dd>Distanciel ou présentiel intra · cohortes de 8 max</dd>
+              </div>
+            </dl>
+          </aside>
         </div>
-        <p class="cta-note reveal d3">Gratuit · 30 min · Sans engagement</p>
-        <a class="link-tertiary reveal d4" href="#offre">Découvrir l'offre ↓</a>
       </div>
+      <div class="scroll-hint"><span>défiler</span><span class="bar"></span></div>
+    </section>
 
-      <aside class="hero-panel reveal d3" aria-label="Résumé de l'offre">
-        <p class="offer-chip">4 bundles métier</p>
-        <h2 class="hero-panel-title">Apprendre à contrôler l'IA, pas à utiliser des outils.</h2>
-        <p>La majorité des formations IA vous apprennent à utiliser des outils. Ilmera vous apprend à contrôler ce que ces outils produisent — vérifier, structurer, décider. Avec la rigueur d'un audit appliquée à l'usage quotidien de l'IA.</p>
-        <dl class="hero-facts">
-          <div><dt>Bundles</dt><dd>4 formations · ~30h chacune · 2 200 € HT</dd></div>
-          <div><dt>Métiers</dt><dd>Marketing · Recrutement · Visuel · Documents</dd></div>
-          <div><dt>Format</dt><dd>100 % en ligne · à votre rythme</dd></div>
-        </dl>
-      </aside>
+    <!-- ============ BANDE SIGNATURE (sous le hero) ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>L'IA sans approximation</span>
+        <span>Formuler · Vérifier · Détecter</span>
+        <span>La rigueur d'un audit, appliquée à l'IA</span>
+        <span>Corrections humaines, pas un bot</span>
+        <span>Chaque module s'ouvre sur une erreur réelle de l'IA</span>
+        <span>L'IA sans approximation</span>
+        <span>Formuler · Vérifier · Détecter</span>
+        <span>La rigueur d'un audit, appliquée à l'IA</span>
+        <span>Corrections humaines, pas un bot</span>
+        <span>Chaque module s'ouvre sur une erreur réelle de l'IA</span>
+      </div>
     </div>
-  </div>
-  <div class="scroll-hint"><span>défiler</span><span class="bar"></span></div>
-</section>
 
-<!-- ============ BANDE SIGNATURE (sous le hero) ============ -->
-<div class="ticker" aria-hidden="true">
-  <div class="ticker-track">
-    <span>L'IA sans approximation</span>
-    <span>Vérifier · Structurer · Décider</span>
-    <span>La rigueur d'un audit, appliquée à l'IA</span>
-    <span>Corrections humaines, pas un bot</span>
-    <span>Chaque module s'ouvre sur une erreur réelle de l'IA</span>
-    <span>L'IA sans approximation</span>
-    <span>Vérifier · Structurer · Décider</span>
-    <span>La rigueur d'un audit, appliquée à l'IA</span>
-    <span>Corrections humaines, pas un bot</span>
-    <span>Chaque module s'ouvre sur une erreur réelle de l'IA</span>
-  </div>
-</div>
+    <!-- ============ S3 · LA MÉTHODE (le socle) ============ -->
+    <section class="section dark" id="methode" data-screen-label="La méthode">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <p class="eyebrow reveal">La méthode</p>
+            <h2 class="h2 reveal d1" style="max-width:16ch">Trois réflexes à intégrer dans votre quotidien.</h2>
+            <p class="lead reveal d2">Les mêmes réflexes qu'en audit ou en contrôle financier — appliqués à l'usage
+              quotidien de l'IA dans votre métier. C'est le socle méthodologique, intégré à chaque bundle.</p>
+            <ul class="gain-list reveal d2">
+              <li><span class="num">01</span><span class="txt"><span style="color:var(--clay-soft)">Formuler</span> une
+                  demande précise — contexte, contraintes, format attendu. La qualité d'une réponse IA se décide dans la
+                  façon de la demander.</span></li>
+              <li><span class="num">02</span><span class="txt"><span style="color:var(--clay-soft)">Vérifier</span> 
+                chaque résultat au crible avant de l'utiliser ou de le diffuser : sources, chiffres, cohérence, avec 
+                des grilles de contrôle prêtes à l'emploi.</span></li>
+              <li><span class="num">03</span><span class="txt"><span style="color:var(--clay-soft)">Détecter</span> 
+                les erreurs typiques de l'IA dans votre métier (chiffres inventés, sources fantômes, biais récurrents) 
+                pour les voir venir, avant qu'elles ne vous coûtent du temps, de l'argent ou votre crédibilité.</span></li>
+            </ul>
+          </div>
+          <div class="reveal d2">
+            <div class="spec-panel">
+              <p class="kicker">Ce que vous gagnez</p>
+              <ul class="spec-list">
+                <li>Des repères clairs pour évaluer une réponse IA avant de l'utiliser ou la diffuser</li>
+                <li>Une méthode applicable dès la semaine suivante, construite sur des cas pratiques de votre métier</li>
+                <li>Des cas d'usage adaptés à votre domaine : Marketing, Recrutement, Visuel ou Documents</li>
+                <li>Un Compagnon Pédagogique à emporter au travail — templates, checklists, grilles de vérification</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<!-- ============ S2 · POURQUOI LA RIGUEUR (cas réels) ============ -->
-<section class="section grid-bg" id="rigueur" data-screen-label="Pourquoi la rigueur">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow reveal">Pourquoi la rigueur</p>
-      <h2 class="h2 reveal d1">Une IA peut se tromper avec une assurance totale. Voici ce qu'on vous apprend à éviter.</h2>
-      <p class="lead reveal d2">Ces cas sont réels et documentés. Ils ne sont pas arrivés à des amateurs — mais à des organisations qui ont fait confiance à un résultat sans le vérifier.</p>
+    <!-- ============ S2 · POURQUOI LA RIGUEUR (cas réels) ============ -->
+    <section class="section grid-bg" id="rigueur" data-screen-label="Pourquoi la rigueur">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow reveal">Pourquoi la rigueur</p>
+          <h2 class="h2 reveal d1">Une IA peut se tromper sans jamais sembler douter. Voici ce que je vous apprend à
+            éviter.</h2>
+          <p class="lead reveal d2">Ces cas sont réels et documentés. Ils ne sont pas arrivés à des amateurs — mais à
+            des organisations qui ont fait confiance à un résultat sans le vérifier.</p>
+        </div>
+        <div class="case-grid">
+          <article class="case-card reveal">
+            <span class="tag">Cas réel</span>
+            <h3>Le chatbot d'Air Canada</h3>
+            <p>Le chatbot de la compagnie a affirmé à un client une politique de remboursement qui n'existait pas.
+              Saisie, la justice a tenu Air Canada responsable des promesses de son IA. Une réponse fluide et fausse a
+              engagé l'entreprise.</p>
+          </article>
+          <article class="case-card reveal d1">
+            <span class="tag">Cas réel</span>
+            <h3>L'avocat et les fausses jurisprudences</h3>
+            <p>Un avocat a soumis à un tribunal des décisions de justice citées par ChatGPT. Problème : ces décisions
+              n'existaient pas. L'IA les avait inventées de toutes pièces, références et numéros compris.</p>
+          </article>
+          <article class="case-card reveal d2">
+            <span class="tag">Cas réel</span>
+            <h3>Galactica, retiré en 3 jours</h3>
+            <p>Le modèle scientifique de Meta a été retiré quelques jours après son lancement : il produisait des
+              affirmations fausses avec le ton de l'évidence. La fluidité d'une réponse n'est jamais une preuve de sa
+              fiabilité.</p>
+          </article>
+        </div>
+        <p class="note-line reveal">Chez ILMERA, chaque module s'ouvre sur une erreur réelle de l'IA — parce qu'on
+          apprend mieux la vérification en comprenant d'abord où l'IA se trompe.</p>
+      </div>
+    </section>
+
+    <!-- ============ S4 · LA FORMATRICE ============ -->
+    <section class="section" id="formatrice" data-screen-label="La formatrice">
+      <div class="wrap">
+        <div class="bio">
+          <div class="bio-photo reveal">
+            <div class="ph">portrait · safae-portrait.jpg</div>
+            <img src="safae-portrait.jpg" alt="Portrait de Safae Chguar, fondatrice d'ILMERA" loading="lazy"
+              onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'" />
+            <span class="cap">Fondatrice d'ILMERA</span>
+          </div>
+          <div>
+            <p class="eyebrow reveal">Votre formatrice</p>
+            <h2 class="reveal d1">Safae Chguar</h2>
+            <p class="reveal d2">J'ai passé près de 10 ans à vérifier ce que d'autres produisaient — en contrôle
+              financier chez BNP Paribas, comme data analyst chez BMW, en audit en cabinet d'expertise comptable. Master
+              en finance, licence en science des données.</p>
+            <p class="reveal d2"><strong>J'ai formé plus de 50 professionnels à l'IA</strong> avant la création formelle
+              d'ILMERA.</p>
+            <p class="reveal d3"
+              style="color:var(--clay-deep);font-family:var(--serif);font-style:italic;font-size:1.25rem;line-height:1.4;max-width:46ch">
+              « Ce parcours explique mon exigence : rendre l'IA utile dans l'entreprise, sans jamais lâcher le contrôle.
+              »</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ S5 · BANDE CTA INTERMÉDIAIRE ============ -->
+    <section class="cta-strip" data-screen-label="CTA intermédiaire">
+      <div class="wrap strip-inner">
+        <div>
+          <h2 class="strip-title reveal">Pas sûr du bon parcours pour votre métier ? Parlons-en 30 minutes.</h2>
+          <p class="cta-note on-dark reveal d1">Gratuit · 30 min · Sans engagement</p>
+        </div>
+        <div class="reveal d1">
+          <a class="btn btn-on-dark" href="entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil
+            <span class="arr">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ S6 · LE FORMAT ============ -->
+    <section class="section dark" id="format" data-screen-label="Le format">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow reveal">Le format</p>
+          <h2 class="h2 reveal d1">En direct, en petite cohorte, encadré du début à la fin.</h2>
+          <p class="lead reveal d2">La plupart des formations IA sont des vidéos qu'on regarde seul, et qu'on abandonne
+            au bout de deux semaines. ILMERA est construit à l'inverse : 2 jours en direct avec votre formatrice, en
+            cohorte de 8 maximum, avec un suivi qui continue après.</p>
+        </div>
+        <div class="prog-grid">
+          <article class="prog-card reveal">
+            <h3>Le direct, pas le différé</h3>
+            <p>Vos 2 jours de formation sont en visioconférence en direct avec votre formatrice. Vos questions trouvent
+              une réponse immédiate, vos cas sont travaillés ensemble. Une vraie professionnelle, présente — pas un chatbot à déchiffrer.
+            </p>
+          </article>
+          <article class="prog-card reveal d1">
+            <h3>Cohorte de 8, mono-métier</h3>
+            <p>Vous apprenez avec 7 autres professionnels du même métier que vous. Les cas pratiques résonnent, les
+              discussions sont concrètes. Une cohorte resserrée où chaque apprenant a sa place.</p>
+          </article>
+          <article class="prog-card reveal">
+            <h3>Un diagnostic avant / après</h3>
+            <p>Vous passez le même test au début et à la fin de la formation. Vous repartez avec un score chiffré - la
+              preuve de votre progression, noir sur blanc.</p>
+          </article>
+          <article class="prog-card reveal d1">
+            <h3>Un suivi qui ne s'arrête pas le vendredi soir</h3>
+            <p>Après la formation, vous soumettez un cas réel de votre travail. Correction écrite détaillée par votre
+              formatrice. Et vous gardez l'accès au Discord ILMERA — communauté par métier, contact direct avec votre
+              formatrice, mises à jour des outils.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ S7 · L'OFFRE — 4 BUNDLES ============ -->
+    <section class="section" id="offre" data-screen-label="L'offre">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow reveal">L'offre</p>
+          <h2 class="h2 reveal d1">4 formations métier. Une même exigence : l'IA sous contrôle.</h2>
+          <p class="lead reveal d2">Chaque bundle couvre un domaine précis — avec le socle méthodologique ILMERA intégré,
+            des cas pratiques réalistes, et un Compagnon Pédagogique prêt à emporter. Une méthode ancrée dans votre métier : vos cas, vos outils, vos livrables.</p>
+          </div>
+
+
+        <div class="bundle-grid">
+          <article class="bundle-card reveal">
+            <div class="bc-top"><span class="label">Bundle marketing</span><span class="idx">01</span></div>
+            <h3>IA pour le Marketing PME</h3>
+            <p class="meta-line">2 jours en direct · cohorte de 8 max · distanciel par défaut</p>
+            <p>Campagnes publicitaires, posts sociaux, emails, avatars clients, visuels marketing — avec une
+              méthodologie de vérification appliquée à chaque output.</p>
+            <div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span
+                class="chip">Midjourney</span><span class="chip">Canva AI</span></div>
+            <p class="aud">Pour les responsables marketing, dirigeants en charge de la communication et freelances
+              marketing.</p>
+            <div class="bc-foot">
+              <span class="price">2 200 € HT</span>
+              <a class="go" href="formations/marketing-pme.html">Voir le programme <span class="arr">→</span></a>
+            </div>
+          </article>
+
+          <article class="bundle-card reveal d1">
+            <div class="bc-top"><span class="label">Bundle recrutement</span><span class="idx">02</span></div>
+            <h3>IA pour le Recrutement PME</h3>
+            <p class="meta-line">2 jours en direct · cohorte de 8 max · distanciel par défaut</p>
+            <p>Fiches de poste précises, tri de CV, entretiens structurés, onboarding optimisé — sans perdre le contact
+              humain qui fait la différence en PME.</p>
+            <div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span
+                class="chip">Notion AI</span><span class="chip">Custom GPTs</span></div>
+            <p class="aud">Pour les RH PME, dirigeants qui recrutent eux-mêmes et chefs d'équipe.</p>
+            <div class="bc-foot">
+              <span class="price">2 200 € HT</span>
+              <a class="go" href="formations/recrutement-pme.html">Voir le programme <span class="arr">→</span></a>
+            </div>
+          </article>
+
+          <article class="bundle-card reveal">
+            <div class="bc-top"><span class="label">Bundle visuel</span><span class="idx">03</span></div>
+            <h3>IA Génération visuelle</h3>
+            <p class="meta-line">2 jours en direct · cohorte de 8 max · distanciel par défaut</p>
+            <p>Midjourney, DALL-E, Adobe Firefly, Canva AI — produisez vous-même des visuels professionnels cohérents,
+              conformes à votre charte et reproductibles.</p>
+            <div class="chips"><span class="chip">Midjourney</span><span class="chip">DALL-E</span><span
+                class="chip">Firefly</span><span class="chip">Canva AI</span></div>
+            <p class="aud">Pour les chargés de communication, marketeurs, créatifs PME, freelances et dirigeants
+              impliqués dans la communication.</p>
+            <div class="bc-foot">
+              <span class="price">2 200 € HT</span>
+              <a class="go" href="formations/generation-visuelle.html">Voir le programme <span class="arr">→</span></a>
+            </div>
+          </article>
+
+          <article class="bundle-card reveal d1">
+            <div class="bc-top"><span class="label">Bundle documents</span><span class="idx">04</span></div>
+            <h3>IA Analyse de documents</h3>
+            <p class="meta-line">2 jours en direct · cohorte de 8 max · distanciel par défaut</p>
+            <p>NotebookLM, Claude Projects, Custom GPTs — analysez, synthétisez et auditez des documents professionnels
+              avec une rigueur qui garantit la fiabilité des extractions.</p>
+            <div class="chips"><span class="chip">NotebookLM</span><span class="chip">Claude Projects</span><span
+                class="chip">Custom GPTs</span><span class="chip">Perplexity</span></div>
+            <p class="aud">Pour les cadres fonctionnels (audit, conformité, juridique), assistants de direction,
+              consultants et dirigeants en veille.</p>
+            <div class="bc-foot">
+              <span class="price">2 200 € HT</span>
+              <a class="go" href="formations/analyse-documents.html">Voir le programme <span class="arr">→</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="offer-foot reveal d1">
+          <a class="btn btn-ghost" href="formations/index.html">Voir le catalogue complet <span class="arr">→</span></a>
+          <p class="team-note">Vous souhaitez former plus de 5 collaborateurs ? <a href="entretien-conseil/index.html"
+              data-booking>On en parle lors de l'entretien-conseil</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ S8 · MODULE PREUVE (réservé) ============ -->
+    <section class="section" id="temoignages" data-screen-label="Témoignages (réservé)">
+      <div class="wrap">
+        <div class="proof-card reveal">
+          <span class="proof-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+          </span>
+          <p class="proof-eyebrow">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01z" />
+            </svg>
+            Socle de confiance &amp; transparence
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01z" />
+            </svg>
+          </p>
+          <h2 class="proof-title">Aucun faux avis. Mon intégrité est votre première garantie.</h2>
+          <p class="proof-lead">Je m'applique les principes de contrôle que j'enseigne. Je refuse d'afficher de faux
+            avis — générés par une IA ou repris sans vérification. Les premiers retours de mes apprenants, nominatifs
+            (nom, fonction, métier), arriveront ici très bientôt.</p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ S9 · FINANCEMENT & QUALIOPI ============ -->
+    <section class="section qualiopi" id="financement" data-screen-label="Financement & Qualiopi">
+      <div class="wrap">
+        <div class="qual-inner">
+          <div class="qual-badge reveal">
+            <div class="ph" style="display:none">Qualiopi · badge</div>
+            <img src="qualiopi-badge.svg" alt="Logo Qualiopi processus certifié" loading="lazy"
+              onerror="this.style.display='none';this.previousElementSibling.style.display='flex'" />
+          </div>
+          <div>
+            <p class="eyebrow reveal">Financement &amp; certification</p>
+            <h3 class="h3 reveal d1">Certifié Qualiopi — votre formation est finançable.</h3>
+            <p class="reveal d2">ILMERA est certifié Qualiopi, le cadre qualité officiel défini par l'État et exigé par
+              tous les financeurs. Concrètement : votre OPCO ou un financement public peuvent prendre en charge votre
+              formation.</p>
+            <ul class="spec-list reveal d2">
+              <li>Devis et convention de formation fournis au format OPCO</li>
+              <li>Éligible aux TPE de moins de 11 salariés</li>
+              <li>Prix affichés, sans frais cachés</li>
+            </ul>
+            <div class="fin-cta reveal d3">
+              <a class="btn btn-ghost" href="entretien-conseil/index.html" data-booking>Vérifier mon financement <span
+                  class="arr">→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ S10 · FAQ ============ -->
+    <section class="section" id="faq" data-screen-label="FAQ">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow">Questions fréquentes</p>
+          <h2 class="h2">Ce que vous vous demandez sûrement.</h2>
+        </div>
+        <div class="faq reveal d1">
+          <details>
+            <summary>Faut-il déjà connaître l'IA ?</summary>
+            <p class="faq-answer">Non. Il faut savoir utiliser un ordinateur et avoir un compte ChatGPT ou Claude
+              (gratuit suffit pour commencer). Le socle méthodologique intégré à chaque bundle pose toutes les bases
+              nécessaires.</p>
+          </details>
+          <details>
+            <summary>Quel est le format des séances ?</summary>
+            <p class="faq-answer">2 jours en direct avec votre formatrice, en visioconférence (ou en présentiel pour les
+              formations intra-entreprise). Horaires : 9h-12h30 + 14h-17h30 chaque jour, soit 14 heures de formation
+              effective. Vous reprenez ensuite votre activité normale, avec accès au Discord ILMERA et un cas pratique
+              de votre quotidien à soumettre pour correction écrite par votre formatrice.</p>
+          </details>
+          <details>
+            <summary>Et si je rate une séance ?</summary>
+            <p class="faq-answer">Les cohortes étant petites (8 maximum) et le programme structuré sur 2 jours
+              consécutifs, on évite les absences autant que possible. Si un imprévu majeur survient, des arrangements
+              sont possibles : rejoindre une autre cohorte du même bundle ou rattraper certains modules avec votre
+              formatrice.</p>
+          </details>
+          <details>
+            <summary>La formation est-elle finançable par OPCO ?</summary>
+            <p class="faq-answer">Oui. ILMERA est certifié Qualiopi ; devis et convention sont fournis au format OPCO.
+              L'entretien-conseil inclut la vérification de votre éligibilité selon votre branche professionnelle.</p>
+          </details>
+          <details>
+            <summary>Y a-t-il un certificat à l'issue de la formation ?</summary>
+            <p class="faq-answer">Un certificat de réalisation est délivré conformément aux exigences Qualiopi/OPCO. Ce
+              n'est pas encore un titre RNCP — c'est prévu pour une version ultérieure.</p>
+          </details>
+          <details>
+            <summary>Que se passe-t-il si un outil enseigné devient obsolète ?</summary>
+            <p class="faq-answer">La méthode de vérification (le socle) est durable et ne dépend pas des outils. Les
+              modules outils sont mis à jour à chaque cohorte, et le Discord alumni reste votre canal pour suivre les
+              évolutions importantes après la formation.</p>
+          </details>
+          <details>
+            <summary>Puis-je former plusieurs personnes de mon entreprise ?</summary>
+            <p class="faq-answer">Oui. Pour 2-3 collaborateurs en inscriptions individuelles, ils rejoignent les
+              cohortes ouvertes. Pour 5 apprenants et plus, le Pack Entreprise propose une <strong>formation
+                intra-entreprise dédiée</strong> (en présentiel chez vous ou en distanciel privé), avec un audit Besoins
+              Entreprise préalable de 60 minutes. Les modalités se calent pendant l'entretien-conseil.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ S11 · CONTACT / CTA FINAL ============ -->
+    <section class="section cta-band" id="contact" data-screen-label="Contact">
+      <div class="wrap">
+        <div class="grid">
+          <div>
+            <p class="eyebrow reveal">Entrer en contact</p>
+            <h2 class="h2 reveal d1">Vous voulez maîtriser l'IA pour votre métier, avec une méthode.</h2>
+            <p class="lead reveal d2">Réservez un entretien-conseil gratuit de 30 minutes — audit de vos besoins,
+              recommandation du bundle adapté, vérification du financement OPCO. Ou écrivez-moi directement.</p>
+          </div>
+          <div class="contact-panel reveal d2">
+            <a class="btn btn-on-dark" href="entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil
+              gratuit <span class="arr">→</span></a>
+            <a class="btn btn-ghost-dark" href="checklist/index.html">Recevoir d'abord la checklist gratuite</a>
+            <a class="btn btn-ghost-dark" href="mailto:bonjour@ilmera.fr">Écrire directement</a>
+            <p class="legal-note">Vous pouvez aussi me retrouver sur <a href="https://www.linkedin.com/in/chguarsafae/"
+                target="_blank" rel="noopener">LinkedIn</a> — je publie chaque semaine pour les cadres et dirigeants de
+              PME qui veulent maîtriser l'IA sans approximation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ S12 · FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="brand"><span class="dot"></span>ILMERA</div>
+          <div class="tag">L'IA sans approximation.</div>
+          <p class="footer-desc">Organisme de formation certifié Qualiopi. Apprendre à contrôler ce que l'IA produit —
+            formuler, vérifier, détecter — avec la rigueur d'un audit.</p>
+        </div>
+        <div class="footer-cols">
+          <nav class="footer-col" aria-label="Navigation">
+            <h5 class="footer-h">Navigation</h5>
+            <a href="index.html#offre">L'offre</a>
+            <a href="formations/index.html">Catalogue</a>
+            <a href="index.html#formatrice">La formatrice</a>
+            <a href="entretien-conseil/index.html" data-booking>Réserver un entretien</a>
+          </nav>
+          <nav class="footer-col" aria-label="Légal et éthique">
+            <h5 class="footer-h">Légal &amp; éthique</h5>
+            <button type="button" class="footer-legal" data-legal="privacy">Politique de confidentialité</button>
+            <button type="button" class="footer-legal" data-legal="terms">Mentions légales</button>
+            <a href="checklist/index.html">Checklist gratuite</a>
+            <a href="https://www.linkedin.com/in/chguarsafae/" target="_blank" rel="noopener">LinkedIn</a>
+            <span class="footer-no-track">Aucun tracker marketing</span>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ILMERA — Tous droits réservés.</span>
+        <span>Ingénierie rigoureuse de l'usage professionnel de l'IA.</span>
+      </div>
     </div>
-    <div class="case-grid">
-      <article class="case-card reveal">
-        <span class="tag">Cas réel</span>
-        <h3>Le chatbot d'Air Canada</h3>
-        <p>Le chatbot de la compagnie a affirmé à un client une politique de remboursement qui n'existait pas. Saisie, la justice a tenu Air Canada responsable des promesses de son IA. Une réponse fluide et fausse a engagé l'entreprise.</p>
-      </article>
-      <article class="case-card reveal d1">
-        <span class="tag">Cas réel</span>
-        <h3>L'avocat et les fausses jurisprudences</h3>
-        <p>Un avocat a soumis à un tribunal des décisions de justice citées par ChatGPT. Problème : ces décisions n'existaient pas. L'IA les avait inventées de toutes pièces, références et numéros compris.</p>
-      </article>
-      <article class="case-card reveal d2">
-        <span class="tag">Cas réel</span>
-        <h3>Galactica, retiré en 3 jours</h3>
-        <p>Le modèle scientifique de Meta a été retiré quelques jours après son lancement : il produisait des affirmations fausses avec le ton de l'évidence. La fluidité d'une réponse n'est jamais une preuve de sa fiabilité.</p>
-      </article>
-    </div>
-    <p class="note-line reveal">Chez ILMERA, chaque module s'ouvre sur une erreur réelle de l'IA — parce qu'on apprend mieux la vérification en comprenant d'abord où l'IA se trompe.</p>
-  </div>
-</section>
+  </footer>
 
-<!-- ============ S3 · LA MÉTHODE (le Spine) ============ -->
-<section class="section dark" id="methode" data-screen-label="La méthode">
-  <div class="wrap">
-    <div class="split">
+  <!-- ============ COOKIE BANNER ============ -->
+  <div class="cookie-banner" id="cookie-banner" hidden>
+    <div class="cookie-inner">
       <div>
-        <p class="eyebrow reveal">La méthode</p>
-        <h2 class="h2 reveal d1" style="max-width:16ch">Concrètement, on vous apprend trois réflexes.</h2>
-        <p class="lead reveal d2">Les mêmes réflexes qu'en audit ou en contrôle financier — appliqués à l'usage quotidien de l'IA dans votre métier. C'est le Spine méthodologique, intégré à chaque bundle.</p>
-        <ul class="gain-list reveal d2">
-          <li><span class="num">01</span><span class="txt"><span style="color:var(--clay-soft)">Formuler</span> une demande précise — contexte, contraintes, format attendu. La qualité d'une réponse IA se décide dans la façon de la demander.</span></li>
-          <li><span class="num">02</span><span class="txt"><span style="color:var(--clay-soft)">Vérifier</span> un résultat avant de l'utiliser ou de le diffuser — sources, chiffres, cohérence — avec des grilles de contrôle prêtes à l'emploi.</span></li>
-          <li><span class="num">03</span><span class="txt"><span style="color:var(--clay-soft)">Détecter</span> où l'IA se trompe — les erreurs typiques de votre métier, repérées avant qu'elles ne vous coûtent quelque chose.</span></li>
-        </ul>
+        <p class="cookie-title">Votre confidentialité reste votre décision.</p>
+        <p class="cookie-copy">Aucun tracker marketing sur ce site. Vous pouvez autoriser ou refuser les cookies de
+          mesure d'audience (respectueux du RGPD).</p>
       </div>
-      <div class="reveal d2">
-        <div class="spec-panel">
-          <p class="kicker">Ce que vous gagnez</p>
-          <ul class="spec-list">
-            <li>Des repères clairs pour évaluer une réponse IA avant de l'utiliser ou la diffuser</li>
-            <li>Une méthode applicable dès la semaine suivante — pas de la théorie, des cas pratiques de votre métier</li>
-            <li>Des cas d'usage adaptés à votre domaine : Marketing, Recrutement, Visuel ou Documents</li>
-            <li>Un Compagnon Pédagogique à emporter au travail — templates, checklists, grilles de vérification</li>
-          </ul>
-        </div>
+      <div class="cookie-actions">
+        <button class="btn btn-ghost-dark" type="button" data-cookie-action="decline">Refuser</button>
+        <button class="btn btn-on-dark" type="button" data-cookie-action="accept">Accepter</button>
       </div>
     </div>
   </div>
-</section>
 
-<!-- ============ S4 · LA FORMATRICE ============ -->
-<section class="section" id="formatrice" data-screen-label="La formatrice">
-  <div class="wrap">
-    <div class="bio">
-      <div class="bio-photo reveal">
-        <div class="ph">portrait · safae-portrait.jpg</div>
-        <img src="safae-portrait.jpg" alt="Portrait de Safae Chguar, fondatrice d'Ilmera"
-             loading="lazy"
-             onload="this.previousElementSibling.style.display='none'"
-             onerror="this.style.display='none'" />
-        <span class="cap">Fondatrice d'Ilmera</span>
-      </div>
-      <div>
-        <p class="eyebrow reveal">Votre formatrice</p>
-        <h2 class="reveal d1">Safae Chguar</h2>
-        <p class="reveal d2">J'ai passé près de 10 ans à vérifier ce que d'autres produisaient — en contrôle financier chez BNP Paribas, comme data analyst chez BMW, en audit en cabinet d'expertise comptable. Master en finance, licence en science des données.</p>
-        <p class="reveal d2"><strong>J'ai formé plus de 50 professionnels à l'IA</strong> avant la création formelle d'Ilmera.</p>
-        <p class="reveal d3" style="color:var(--clay-deep);font-family:var(--serif);font-style:italic;font-size:1.25rem;line-height:1.4;max-width:46ch">« Ce parcours explique mon exigence : rendre l'IA utile dans l'entreprise, sans jamais lâcher le contrôle. »</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ S5 · BANDE CTA INTERMÉDIAIRE ============ -->
-<section class="cta-strip" data-screen-label="CTA intermédiaire">
-  <div class="wrap strip-inner">
-    <div>
-      <h2 class="strip-title reveal">Pas sûr du bon parcours pour votre métier ? Parlons-en 30 minutes.</h2>
-      <p class="cta-note on-dark reveal d1">Gratuit · 30 min · Sans engagement</p>
-    </div>
-    <div class="reveal d1">
-      <a class="btn btn-on-dark" href="entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil <span class="arr">→</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ S6 · L'OFFRE — 4 BUNDLES ============ -->
-<section class="section" id="offre" data-screen-label="L'offre">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow reveal">L'offre</p>
-      <h2 class="h2 reveal d1">4 formations. Un objectif : l'IA que vous contrôlez.</h2>
-      <p class="lead reveal d2">Chaque bundle couvre un métier précis — avec le Spine méthodologique ILMERA intégré, des cas pratiques réalistes, et un Compagnon Pédagogique prêt à emporter. Pas une formation sur l'IA en général. Une méthode pour votre métier.</p>
-    </div>
-    <div class="launch-note reveal d1">
-      <span class="i">→</span>
-      <span>Offre de lancement : -30 % sur le bundle pour les 5 à 10 premiers clients de chaque parcours, en échange d'un témoignage écrit détaillé.</span>
-    </div>
-
-    <div class="bundle-grid">
-      <article class="bundle-card reveal">
-        <div class="bc-top"><span class="label">Bundle marketing</span><span class="idx">01</span></div>
-        <h3>IA pour le Marketing PME</h3>
-        <p class="meta-line">~30h de contenu · 1 semaine recommandée</p>
-        <p>Campagnes publicitaires, posts sociaux, emails, avatars clients, visuels marketing — avec une méthodologie de vérification appliquée à chaque output.</p>
-        <div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Midjourney</span><span class="chip">Canva AI</span></div>
-        <p class="aud">Pour les responsables marketing, dirigeants en charge de la communication et freelances marketing.</p>
-        <div class="bc-foot">
-          <span class="price">2 200 € HT</span>
-          <a class="go" href="formations/marketing-pme.html">Voir le programme <span class="arr">→</span></a>
-        </div>
-      </article>
-
-      <article class="bundle-card reveal d1">
-        <div class="bc-top"><span class="label">Bundle recrutement</span><span class="idx">02</span></div>
-        <h3>IA pour le Recrutement PME</h3>
-        <p class="meta-line">~30h de contenu · 1 semaine recommandée</p>
-        <p>Fiches de poste précises, tri de CV, entretiens structurés, onboarding optimisé — sans perdre le contact humain qui fait la différence en PME.</p>
-        <div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Notion AI</span><span class="chip">Custom GPTs</span></div>
-        <p class="aud">Pour les RH PME, dirigeants qui recrutent eux-mêmes et chefs d'équipe.</p>
-        <div class="bc-foot">
-          <span class="price">2 200 € HT</span>
-          <a class="go" href="formations/recrutement-pme.html">Voir le programme <span class="arr">→</span></a>
-        </div>
-      </article>
-
-      <article class="bundle-card reveal">
-        <div class="bc-top"><span class="label">Bundle visuel</span><span class="idx">03</span></div>
-        <h3>IA Génération visuelle</h3>
-        <p class="meta-line">~30h de contenu · 1 semaine recommandée</p>
-        <p>Midjourney, DALL-E, Adobe Firefly, Canva AI — produisez vous-même des visuels professionnels cohérents, conformes à votre charte et reproductibles.</p>
-        <div class="chips"><span class="chip">Midjourney</span><span class="chip">DALL-E</span><span class="chip">Firefly</span><span class="chip">Canva AI</span></div>
-        <p class="aud">Pour les chargés de communication, marketeurs, créatifs PME, freelances et dirigeants impliqués dans la communication.</p>
-        <div class="bc-foot">
-          <span class="price">2 200 € HT</span>
-          <a class="go" href="formations/generation-visuelle.html">Voir le programme <span class="arr">→</span></a>
-        </div>
-      </article>
-
-      <article class="bundle-card reveal d1">
-        <div class="bc-top"><span class="label">Bundle documents</span><span class="idx">04</span></div>
-        <h3>IA Analyse de documents</h3>
-        <p class="meta-line">~30h de contenu · 1 semaine recommandée</p>
-        <p>NotebookLM, Claude Projects, Custom GPTs — analysez, synthétisez et auditez des documents professionnels avec une rigueur qui garantit la fiabilité des extractions.</p>
-        <div class="chips"><span class="chip">NotebookLM</span><span class="chip">Claude Projects</span><span class="chip">Custom GPTs</span><span class="chip">Perplexity</span></div>
-        <p class="aud">Pour les cadres fonctionnels (audit, conformité, juridique), assistants de direction, consultants et dirigeants en veille.</p>
-        <div class="bc-foot">
-          <span class="price">2 200 € HT</span>
-          <a class="go" href="formations/analyse-documents.html">Voir le programme <span class="arr">→</span></a>
-        </div>
-      </article>
-    </div>
-
-    <div class="offer-foot reveal d1">
-      <a class="btn btn-ghost" href="formations/index.html">Voir le catalogue complet <span class="arr">→</span></a>
-      <p class="team-note">Vous voulez former 2-3 personnes ? <a href="entretien-conseil/index.html" data-booking>On en parle en entretien-conseil</a>.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ S7 · LE FORMAT ============ -->
-<section class="section dark" id="format" data-screen-label="Le format">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow reveal">Le format</p>
-      <h2 class="h2 reveal d1">En ligne et à votre rythme — mais jamais livré à vous-même.</h2>
-      <p class="lead reveal d2">La plupart des formations IA en ligne sont des vidéos qu'on regarde seul, et qu'on abandonne. ILMERA est construit à l'inverse : la flexibilité du distanciel, avec l'accompagnement d'une vraie formatrice.</p>
-    </div>
-    <div class="prog-grid">
-      <article class="prog-card reveal">
-        <h3>Des corrections humaines, pas un bot</h3>
-        <p>Vos cas pratiques sont corrigés par écrit, en détail, par la formatrice — sous 5 jours ouvrés. Pas de chatbot pédagogique, une vraie professionnelle qui lit, évalue et vous répond.</p>
-      </article>
-      <article class="prog-card reveal d1">
-        <h3>Un diagnostic avant / après</h3>
-        <p>Vous passez le même test au début et à la fin. Vous repartez avec un score chiffré et la preuve concrète de votre progression — pas une simple impression.</p>
-      </article>
-      <article class="prog-card reveal">
-        <h3>Un rendez-vous live chaque mois</h3>
-        <p>75 minutes en direct, sur le sujet le plus demandé par les apprenants de votre bundle. Plus une communauté Discord par métier, qui continue après la formation.</p>
-      </article>
-      <article class="prog-card reveal d1">
-        <h3>30 jours d'ancrage après la formation</h3>
-        <p>Une capsule courte par jour pendant 30 jours pour lutter contre l'oubli et ancrer la méthode dans votre quotidien professionnel.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ S8 · MODULE PREUVE (réservé) ============ -->
-<section class="section" id="temoignages" data-screen-label="Témoignages (réservé)">
-  <div class="wrap">
-    <div class="proof-card reveal">
-      <span class="proof-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-      </span>
-      <p class="proof-eyebrow">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01z"/></svg>
-        Pile de confiance &amp; transparence
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01z"/></svg>
-      </p>
-      <h2 class="proof-title">Aucun faux avis. Notre intégrité est votre première garantie.</h2>
-      <p class="proof-lead">Chez ILMERA, nous nous appliquons les principes de contrôle que nous enseignons. Nous refusons d'afficher de faux avis — générés par une IA ou repris sans vérification. Les premiers retours de nos apprenants, nominatifs (nom, fonction, métier), arriveront ici très bientôt.</p>
-      <div class="proof-inner">
-        <h3>Amorçage de collecte — offre de lancement</h3>
-        <p>Vous faites partie des premiers inscrits ? <strong>-30 % sur votre bundle</strong> en échange d'un témoignage écrit détaillé, une fois la formation terminée.</p>
-        <a class="btn btn-ghost" href="entretien-conseil/index.html" data-booking>Profiter de l'offre de lancement <span class="arr">→</span></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ S9 · FINANCEMENT & QUALIOPI ============ -->
-<section class="section qualiopi" id="financement" data-screen-label="Financement & Qualiopi">
-  <div class="wrap">
-    <div class="qual-inner">
-      <div class="qual-badge reveal">
-        <div class="ph" style="display:none">Qualiopi · badge</div>
-        <img src="qualiopi-badge.svg" alt="Logo Qualiopi processus certifié"
-             loading="lazy"
-             onerror="this.style.display='none';this.previousElementSibling.style.display='flex'" />
-      </div>
-      <div>
-        <p class="eyebrow reveal">Financement &amp; certification</p>
-        <h3 class="h3 reveal d1">Certifié Qualiopi — votre formation est finançable.</h3>
-        <p class="reveal d2">Ilmera est certifié Qualiopi par le Ministère du Travail — le cadre qualité officiel qu'exigent tous les financeurs. Concrètement : votre OPCO, votre CPF ou un financement public peuvent prendre en charge votre formation.</p>
-        <ul class="spec-list reveal d2">
-          <li>Devis et convention de formation fournis au format OPCO</li>
-          <li>Éligible aux TPE de moins de 11 salariés</li>
-          <li>Prix affichés, sans frais cachés</li>
-        </ul>
-        <div class="fin-cta reveal d3">
-          <a class="btn btn-ghost" href="entretien-conseil/index.html" data-booking>Vérifier mon financement <span class="arr">→</span></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ S10 · FAQ ============ -->
-<section class="section" id="faq" data-screen-label="FAQ">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">Questions fréquentes</p>
-      <h2 class="h2">Ce que vous vous demandez sûrement.</h2>
-    </div>
-    <div class="faq reveal d1">
-      <details>
-        <summary>Faut-il déjà connaître l'IA ?</summary>
-        <p class="faq-answer">Non. Il faut savoir utiliser un ordinateur et avoir un compte ChatGPT ou Claude (gratuit suffit pour commencer). Le Spine méthodologique intégré à chaque bundle pose toutes les bases nécessaires.</p>
-      </details>
-      <details>
-        <summary>Combien de temps faut-il y consacrer ?</summary>
-        <p class="faq-answer">Environ 30 heures de contenu par bundle (de 25 à 35 h selon le parcours). Recommandé en 1 semaine intensive (5-7h/jour), étalable sur 4 semaines selon vos contraintes professionnelles.</p>
-      </details>
-      <details>
-        <summary>La formation est-elle finançable par OPCO ?</summary>
-        <p class="faq-answer">Oui. ILMERA est certifié Qualiopi ; devis et convention sont fournis au format OPCO. L'entretien-conseil inclut la vérification de votre éligibilité selon votre branche professionnelle.</p>
-      </details>
-      <details>
-        <summary>Y a-t-il un certificat à l'issue de la formation ?</summary>
-        <p class="faq-answer">Un certificat de réalisation est délivré conformément aux exigences Qualiopi/OPCO. Ce n'est pas encore un titre RNCP — c'est prévu pour une version ultérieure.</p>
-      </details>
-      <details>
-        <summary>Que se passe-t-il si un outil enseigné devient obsolète ?</summary>
-        <p class="faq-answer">La méthode de vérification (le Spine) est durable et ne dépend pas des outils. Les modules outils sont mis à jour régulièrement, et le live mensuel intègre les évolutions récentes.</p>
-      </details>
-      <details>
-        <summary>Puis-je former plusieurs personnes de mon entreprise ?</summary>
-        <p class="faq-answer">Oui. Chaque personne suit son propre parcours, en inscription individuelle. Pour 2-3 collaborateurs — ou un projet d'équipe plus large, avec remises à partir de 5 apprenants — les modalités se calent pendant l'entretien-conseil.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- ============ S11 · CONTACT / CTA FINAL ============ -->
-<section class="section cta-band" id="contact" data-screen-label="Contact">
-  <div class="wrap">
-    <div class="grid">
-      <div>
-        <p class="eyebrow reveal">Entrer en contact</p>
-        <h2 class="h2 reveal d1">Vous voulez maîtriser l'IA pour votre métier, avec une méthode.</h2>
-        <p class="lead reveal d2">Réservez un entretien-conseil gratuit de 30 minutes — audit de vos besoins, recommandation du bundle adapté, vérification du financement OPCO. Ou écrivez-moi directement.</p>
-      </div>
-      <div class="contact-panel reveal d2">
-        <a class="btn btn-on-dark" href="entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil gratuit <span class="arr">→</span></a>
-        <a class="btn btn-ghost-dark" href="checklist/index.html">Recevoir d'abord la checklist gratuite</a>
-        <a class="btn btn-ghost-dark" href="mailto:bonjour@ilmera.fr">Écrire directement</a>
-        <p class="legal-note">Vous pouvez aussi me retrouver sur <a href="https://www.linkedin.com/in/chguarsafae/" target="_blank" rel="noopener">LinkedIn</a> — je publie chaque semaine pour les cadres et dirigeants de PME qui veulent maîtriser l'IA sans approximation.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<!-- ============ S12 · FOOTER ============ -->
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer-top">
-      <div class="footer-brand-col">
-        <div class="brand"><span class="dot"></span>ILMERA</div>
-        <div class="tag">L'IA sans approximation.</div>
-        <p class="footer-desc">Organisme de formation certifié Qualiopi. Apprendre à contrôler ce que l'IA produit — vérifier, structurer, décider — avec la rigueur d'un audit.</p>
-      </div>
-      <div class="footer-cols">
-        <nav class="footer-col" aria-label="Navigation">
-          <h5 class="footer-h">Navigation</h5>
-          <a href="index.html#offre">L'offre</a>
-          <a href="formations/index.html">Catalogue</a>
-          <a href="index.html#formatrice">La formatrice</a>
-          <a href="entretien-conseil/index.html" data-booking>Réserver un entretien</a>
-        </nav>
-        <nav class="footer-col" aria-label="Légal et éthique">
-          <h5 class="footer-h">Légal &amp; éthique</h5>
-          <button type="button" class="footer-legal" data-legal="privacy">Politique de confidentialité</button>
-          <button type="button" class="footer-legal" data-legal="terms">Mentions légales</button>
-          <a href="checklist/index.html">Checklist gratuite</a>
-          <a href="https://www.linkedin.com/in/chguarsafae/" target="_blank" rel="noopener">LinkedIn</a>
-          <span class="footer-no-track">Aucun tracker marketing</span>
-        </nav>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 Ilmera — Tous droits réservés.</span>
-      <span>Ingénierie rigoureuse de l'usage professionnel de l'IA.</span>
-    </div>
-  </div>
-</footer>
-
-<!-- ============ COOKIE BANNER ============ -->
-<div class="cookie-banner" id="cookie-banner" hidden>
-  <div class="cookie-inner">
-    <div>
-      <p class="cookie-title">Votre confidentialité reste votre décision.</p>
-      <p class="cookie-copy">Aucun tracker marketing sur ce site. Vous pouvez autoriser ou refuser les cookies de mesure d'audience (respectueux du RGPD).</p>
-    </div>
-    <div class="cookie-actions">
-      <button class="btn btn-ghost-dark" type="button" data-cookie-action="decline">Refuser</button>
-      <button class="btn btn-on-dark" type="button" data-cookie-action="accept">Accepter</button>
-    </div>
-  </div>
-</div>
-
-<script src="app.js"></script>
+  <script src="app.js"></script>
 </body>
+
 </html>

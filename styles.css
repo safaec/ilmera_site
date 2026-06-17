@@ -1793,7 +1793,7 @@ p {
 }
 
 .prog-card.spine::after {
-  content: "SPINE";
+  content: "socle";
   position: absolute;
   top: 22px;
   right: 26px;
