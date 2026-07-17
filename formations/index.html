@@ -4,8 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="theme-color" content="#F4EAD5" />
-<title>ILMERA | Catalogue des formations IA</title>
-<meta name="description" content="4 formations IA en direct pour les cadres et dirigeants de PME : Marketing PME, Recrutement PME, Génération visuelle, Analyse de documents. 2 jours en cohorte de 8, 2 200 € HT, finançable OPCO." />
+<title>ILMERA | Formation IA — Individuel ou intra-entreprise</title>
+<meta name="description" content="Formation IA pour dirigeants et équipes : un socle méthodologique commun, 4 axes (marketing, recrutement, visuel, documents). Formule individuelle en cohorte ouverte, ou intra-entreprise sur mesure à partir de 5 personnes. 2 jours, finançable OPCO." />
 <link rel="stylesheet" href="../styles.css" />
 <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
 </head>
@@ -38,100 +38,196 @@
 <main id="main">
 
 <!-- ============ HERO ============ -->
-<section class="hero page-hero" id="hero" data-screen-label="Catalogue hero">
+<section class="hero page-hero" id="hero" data-screen-label="Offre hero">
   <canvas id="neural"></canvas>
   <div class="hero-glow g1"></div>
   <div class="hero-glow g2"></div>
   <div class="wrap page-hero-inner">
-    <p class="eyebrow reveal">Le catalogue</p>
-    <h1 class="reveal d1">4 formations métier. Une même exigence : l'IA sous contrôle.</h1>
+    <p class="eyebrow reveal">L'offre</p>
+    <h1 class="reveal d1">Un socle commun. Deux formats, selon qui vous êtes.</h1>
     <p class="kicker reveal d2">ILMERA. L'IA sans approximation.</p>
-    <p class="lead reveal d2">Chaque bundle couvre un métier précis — avec le socle méthodologique ILMERA intégré, des cas pratiques réalistes, et un Compagnon Pédagogique prêt à emporter au travail.</p>
-    <div class="hero-cta reveal d3">
-      <a class="btn btn-primary" href="../entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil gratuit <span class="arr">→</span></a>
-      <a class="btn btn-ghost" href="#bundles">Voir les 4 bundles</a>
+    <p class="lead reveal d2">Vous venez seul ou avec un petit groupe mixte : la formule individuelle, en cohorte ouverte. Vous formez votre équipe : l'intra-entreprise, sur mesure, à partir de 5 personnes. Même méthode, même exigence — le format s'adapte à vous, pas l'inverse.</p>
+    <div class="hero-cta reveal d4">
+      <a class="btn btn-primary" href="#individuel">Formation individuelle <span class="arr">→</span></a>
+      <a class="btn btn-ghost" href="#equipe">Formation intra-entreprise <span class="arr">→</span></a>
     </div>
-    <p class="cta-note reveal d4">Gratuit · 30 min · Sans engagement</p>
+    <p class="cta-note reveal d4">Un doute sur le format qu'il vous faut ? <a href="../entretien-conseil/index.html" data-booking>30 min d'entretien-conseil gratuit</a>, on tranche ensemble.</p>
   </div>
 </section>
 
-<!-- ============ BUNDLES ============ -->
-<section class="section grid-bg" id="bundles" data-screen-label="Les 4 bundles">
+<!-- ============ LE TRONC COMMUN ============ -->
+<section class="section" data-screen-label="Tronc commun">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow">Les 4 bundles</p>
-      <h2 class="h2">Choisissez la formation adaptée à votre métier.</h2>
-      <p class="lead">Tous les bundles incluent le socle méthodologique, des cas pratiques de votre métier, le diagnostic avant/après, le Compagnon Pédagogique et l'accès au Discord ILMERA.</p>
+      <p class="eyebrow">Le socle commun</p>
+      <h2 class="h2">Identique en individuel comme en intra-entreprise.</h2>
+      <p class="lead">Peu importe le format ou les axes retenus, chaque formation ILMERA repose sur la même base — c'est elle qui garantit la fiabilité, pas le sujet du jour.</p>
+    </div>
+    <div class="prog-grid">
+      <article class="prog-card spine reveal">
+        <h3>Le socle méthodologique</h3>
+        <p>Méthodologie de l'IA fiable, principes de vérification, prompt engineering rigoureux, détection des erreurs typiques.</p>
+      </article>
+      <article class="prog-card reveal d1">
+        <h3>Diagnostic avant/après</h3>
+        <p>Un diagnostic IA en début et en fin de formation, avec un score chiffré comparé, pour mesurer concrètement votre progression.</p>
+      </article>
+      <article class="prog-card reveal">
+        <h3>Cas réel</h3>
+        <p>Votre propre cas réel anonymisé, corrigé par écrit par la formatrice sous 5 jours ouvrés.</p>
+      </article>
+      <article class="prog-card reveal d1">
+        <h3>Compagnon Pédagogique</h3>
+        <p>Templates, grilles de vérification et checklists téléchargeables — conçus pour être utilisés au travail.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LES 4 AXES (simplifié) ============ -->
+<section class="section grid-bg" id="axes" data-screen-label="Les 4 axes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Les 4 axes</p>
+      <h2 class="h2">Choisis avec vous, pas sur un catalogue.</h2>
+      <p class="lead">En individuel, un ou deux axes sont explorés selon votre cohorte. En intra-entreprise, les 4 sont accessibles et approfondis selon les besoins de votre équipe.</p>
     </div>
 
     <div class="bundle-grid">
-      <!-- Marketing -->
       <article class="bundle-card reveal">
-        <div class="bc-top"><span class="label">Bundle marketing</span><span class="idx">01</span></div>
-        <h3>IA pour le Marketing PME</h3>
-        <p class="meta-line">2 jours en direct · cohorte de 8 max · distanciel par défaut</p>
-        <p>Campagnes publicitaires, posts sociaux, emails, avatars clients, visuels marketing — avec une méthodologie de vérification appliquée à chaque output.</p>
+        <div class="bc-top"><span class="label">Axe</span><span class="idx">01</span></div>
+        <h3>Marketing PME</h3>
+        <p>Campagnes, posts sociaux, emails, avatars clients, visuels — vérifiés avant diffusion.</p>
         <div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Midjourney</span><span class="chip">Canva AI</span></div>
-        <p class="aud">Pour les responsables marketing, dirigeants en charge de la communication et freelances marketing.</p>
-        <div class="bc-foot">
-          <span class="price">2 200 € HT</span>
-          <a class="go" href="marketing-pme.html">Voir le programme <span class="arr">→</span></a>
-        </div>
       </article>
 
-      <!-- Recrutement -->
       <article class="bundle-card reveal d1">
-        <div class="bc-top"><span class="label">Bundle recrutement</span><span class="idx">02</span></div>
-        <h3>IA pour le Recrutement PME</h3>
-        <p class="meta-line">2 jours en direct · cohorte de 8 max · distanciel par défaut</p>
-        <p>Fiches de poste précises, tri de CV, entretiens structurés, onboarding optimisé — sans perdre le contact humain qui fait la différence en PME.</p>
+        <div class="bc-top"><span class="label">Axe</span><span class="idx">02</span></div>
+        <h3>Recrutement PME</h3>
+        <p>Fiches de poste, tri de CV, entretiens structurés, onboarding — sans perdre le contact humain.</p>
         <div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Notion AI</span><span class="chip">Custom GPTs</span></div>
-        <p class="aud">Pour les RH PME, dirigeants qui recrutent eux-mêmes et chefs d'équipe.</p>
-        <div class="bc-foot">
-          <span class="price">2 200 € HT</span>
-          <a class="go" href="recrutement-pme.html">Voir le programme <span class="arr">→</span></a>
-        </div>
       </article>
 
-      <!-- Visuel -->
       <article class="bundle-card reveal">
-        <div class="bc-top"><span class="label">Bundle visuel</span><span class="idx">03</span></div>
-        <h3>IA Génération visuelle</h3>
-        <p class="meta-line">2 jours en direct · cohorte de 8 max · distanciel par défaut</p>
-        <p>Midjourney, DALL-E, Adobe Firefly, Canva AI — produisez vous-même des visuels professionnels cohérents, conformes à votre charte et reproductibles.</p>
+        <div class="bc-top"><span class="label">Axe</span><span class="idx">03</span></div>
+        <h3>Génération visuelle</h3>
+        <p>Visuels professionnels cohérents avec votre charte, reproductibles d'une campagne à l'autre.</p>
         <div class="chips"><span class="chip">Midjourney</span><span class="chip">DALL-E</span><span class="chip">Firefly</span><span class="chip">Canva AI</span></div>
-        <p class="aud">Pour les chargés de communication, marketeurs, créatifs PME, freelances et dirigeants impliqués dans la communication.</p>
-        <div class="bc-foot">
-          <span class="price">2 200 € HT</span>
-          <a class="go" href="generation-visuelle.html">Voir le programme <span class="arr">→</span></a>
-        </div>
       </article>
 
-      <!-- Documents -->
       <article class="bundle-card reveal d1">
-        <div class="bc-top"><span class="label">Bundle documents</span><span class="idx">04</span></div>
-        <h3>IA Analyse de documents</h3>
-        <p class="meta-line">2 jours en direct · cohorte de 8 max · distanciel par défaut</p>
-        <p>NotebookLM, Claude Projects, Custom GPTs — analysez, synthétisez et auditez des documents professionnels avec une rigueur qui garantit la fiabilité des extractions.</p>
+        <div class="bc-top"><span class="label">Axe</span><span class="idx">04</span></div>
+        <h3>Analyse de documents</h3>
+        <p>Synthèse, extraction et audit de documents professionnels, avec une rigueur qui garantit la fiabilité.</p>
         <div class="chips"><span class="chip">NotebookLM</span><span class="chip">Claude Projects</span><span class="chip">Custom GPTs</span><span class="chip">Perplexity</span></div>
-        <p class="aud">Pour les cadres fonctionnels (audit, conformité, juridique), assistants de direction, consultants et dirigeants en veille.</p>
-        <div class="bc-foot">
-          <span class="price">2 200 € HT</span>
-          <a class="go" href="analyse-documents.html">Voir le programme <span class="arr">→</span></a>
-        </div>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- ============ OFFRE INDIVIDUELLE ============ -->
+<section class="section" id="individuel" style="background:var(--cream-light);border-block:1px solid var(--line)" data-screen-label="Offre individuelle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Formule 1 — Individuel</p>
+      <h2 class="h2">Vous venez seul, en cohorte ouverte.</h2>
+      <p class="lead">Le socle commun, plus un ou deux axes explorés selon le profil de votre cohorte — définis avec vous en entretien-conseil.</p>
+    </div>
+    <dl class="facts reveal d1">
+      <div><dt>Durée</dt><dd>2 jours en direct · 14 h effectives</dd></div>
+      <div><dt>Format</dt><dd>Présentiel ou distanciel · cohorte de 8 max</dd></div>
+      <div><dt>Prérequis</dt><dd>Ordinateur + compte ChatGPT ou Claude (gratuit suffisant)</dd></div>
+      <div><dt>Suivi</dt><dd>Cas réel corrigé par écrit + accès Discord permanent</dd></div>
+    </dl>
+    <div class="price-card reveal d2">
+      <p class="label">Formation individuelle</p>
+      <div class="amount">2 200 € HT <span>tarif individuel · tout inclus</span></div>
+      <p class="sub">Finançable OPCO — devis et convention fournis au format OPCO.</p>
+    </div>
+    <div class="hero-cta reveal d2" style="margin-top:24px">
+      <a class="btn btn-primary" href="../entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil gratuit <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OFFRE INTRA-ENTREPRISE ============ -->
+<section class="section" id="equipe" data-screen-label="Offre intra-entreprise">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Formule 2 — Intra-entreprise</p>
+      <h2 class="h2">Vous formez votre équipe.</h2>
+      <p class="lead">Le même socle commun, mais les 4 axes sont accessibles et approfondis selon les besoins réels de votre équipe — pas limités à un ou deux comme en individuel.</p>
+    </div>
+    <dl class="facts reveal d1">
+      <div><dt>Durée</dt><dd>2 jours · 14 h effectives</dd></div>
+      <div><dt>Format</dt><dd>Présentiel ou distanciel, au choix</dd></div>
+      <div><dt>Effectif</dt><dd>À partir de 5 personnes</dd></div>
+      <div><dt>Contenu</dt><dd>Socle commun + axes approfondis, calibrés sur votre équipe</dd></div>
+      <div><dt>Suivi</dt><dd>Cas réel corrigé par écrit + accès Discord permanent</dd></div>
+    </dl>
+    <div class="price-card reveal d2">
+      <p class="label">Formation intra-entreprise</p>
+      <div class="amount">Tarif individuel × nombre de personnes <span>avec remise dégressive à partir de 5</span></div>
+      <p class="sub">Le calcul exact et le devis se font en entretien-conseil, une fois votre effectif et vos axes prioritaires connus. Finançable OPCO.</p>
+    </div>
+    <div class="hero-cta reveal d2" style="margin-top:24px">
+      <a class="btn btn-primary" href="../entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil gratuit <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INCLUS ============ -->
+<section class="section dark" data-screen-label="Ce qui est inclus">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Ce qui est inclus</p>
+      <h2 class="h2">Dans les deux formules.</h2>
+    </div>
+    <div class="incl-grid reveal d1">
+      <div class="incl-item">Diagnostic IA en début et fin de formation — score chiffré comparé</div>
+      <div class="incl-item">Socle méthodologique commun aux deux formules</div>
+      <div class="incl-item">Cas pratiques sur les axes retenus + votre cas réel avec correction experte</div>
+      <div class="incl-item">Corrections écrites par la formatrice sous 5 jours ouvrés</div>
+      <div class="incl-item">Accès Discord ILMERA — communauté qui survit à la formation</div>
+      <div class="incl-item">Compagnon Pédagogique téléchargeable — templates, checklists, grilles</div>
+      <div class="incl-item">Certificat de réalisation avec rapport de progression chiffré</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" data-screen-label="FAQ">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Questions fréquentes</p>
+      <h2 class="h2">Ce que vous vous demandez.</h2>
+    </div>
+    <div class="faq reveal d1">
+      <details>
+        <summary>Comment savoir si je pars sur l'individuel ou l'intra-entreprise ?</summary>
+        <p class="faq-answer">Si vous venez seul ou à deux, l'individuel. À partir de 5 personnes de la même structure, l'intra-entreprise devient pertinente — le format et le prix se calibrent sur votre équipe. On en parle en entretien-conseil, un seul point d'entrée pour les deux formules.</p>
+      </details>
+      <details>
+        <summary>En intra-entreprise, peut-on vraiment couvrir les 4 axes en 2 jours ?</summary>
+        <p class="faq-answer">On ne couvre pas les 4 en profondeur sur 2 jours — on calibre avec vous lesquels approfondir selon les besoins réels de l'équipe, en gardant toujours le socle commun intact.</p>
+      </details>
+      <details>
+        <summary>Comment est calculé le prix intra-entreprise ?</summary>
+        <p class="faq-answer">Base : tarif individuel × nombre de personnes, avec une remise dégressive à partir de 5. Le montant exact est confirmé en entretien-conseil une fois votre effectif connu.</p>
+      </details>
+    </div>
+    <p class="faq-more reveal d2">Prérequis, financement OPCO, certificat… <a href="../index.html#faq">voir la FAQ complète</a>.</p>
   </div>
 </section>
 
 <!-- ============ CTA ============ -->
-<section class="section cta-band" data-screen-label="CTA catalogue">
+<section class="section cta-band" data-screen-label="CTA final">
   <div class="wrap">
     <div class="grid">
       <div>
-        <p class="eyebrow reveal">Pas sûr du bon bundle ?</p>
-        <h2 class="h2 reveal d1">30 minutes pour choisir la bonne formation.</h2>
-        <p class="lead reveal d2">Entretien-conseil gratuit — audit de vos besoins, recommandation du bundle adapté, vérification du financement OPCO.</p>
+        <p class="eyebrow reveal">Prochaine étape</p>
+        <h2 class="h2 reveal d1">Prenons 30 minutes pour trouver le bon format.</h2>
+        <p class="lead reveal d2">Entretien-conseil gratuit — audit de vos besoins, individuel ou intra-entreprise, vérification du financement OPCO.</p>
       </div>
       <div class="contact-panel reveal d2">
         <a class="btn btn-on-dark" href="../entretien-conseil/index.html" data-booking>Réserver mon entretien-conseil gratuit <span class="arr">→</span></a>
