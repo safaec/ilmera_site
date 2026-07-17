@@ -72,7 +72,7 @@
     const LEGAL = {
       privacy: {
         title: 'Politique de confidentialité',
-        html: `<p>Cette page décrit comment Ilmera collecte et utilise vos données lorsque vous demandez la checklist ou réservez un entretien-conseil.</p>
+        html: `<p>Cette page décrit comment ILMERA collecte et utilise vos données lorsque vous demandez la checklist ou réservez un entretien-conseil.</p>
 <h4>Responsable de traitement</h4>
 <p>ILMERA, représentée par Safae Chguar.<br>SIRET 83854313000010 · Contact : <a href="mailto:bonjour@ilmera.fr">bonjour@ilmera.fr</a></p>
 <h4>Données collectées</h4>
@@ -82,7 +82,7 @@
 <h4>Durée de conservation</h4>
 <p>Les données liées à la relation sont conservées le temps nécessaire au suivi et à la preuve du consentement. Les données marketing sont conservées jusqu'au retrait du consentement, ou à défaut de contact actif pendant 3 ans.</p>
 <h4>Destinataires</h4>
-<p>Les données sont destinées à Ilmera, à Brevo (inscriptions et emails), à Calendly (prise de rendez-vous) et à Vercel (hébergement technique du site).</p>
+<p>Les données sont destinées à ILMERA, à Brevo (inscriptions et emails), à Calendly (prise de rendez-vous) et à Vercel (hébergement technique du site).</p>
 <h4>Vos droits</h4>
 <p>Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de retrait de votre consentement à tout moment. Pour les exercer, écrivez à <a href="mailto:bonjour@ilmera.fr">bonjour@ilmera.fr</a>. Vous pouvez aussi introduire une réclamation auprès de la CNIL.</p>
 <h4>Cookies</h4>
@@ -98,7 +98,7 @@
 <h4>Hébergement</h4>
 <p>Ce site est hébergé par Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis — <a href="https://vercel.com" target="_blank" rel="noopener">vercel.com</a>.</p>
 <h4>Propriété intellectuelle</h4>
-<p>L'ensemble des contenus présents sur ce site, sauf mention contraire, est la propriété exclusive d'Ilmera. Toute reproduction totale ou partielle sans autorisation préalable est interdite.</p>
+<p>L'ensemble des contenus présents sur ce site, sauf mention contraire, est la propriété exclusive d'ILMERA. Toute reproduction totale ou partielle sans autorisation préalable est interdite.</p>
 <h4>Crédits</h4>
 <p>Typographies : Fraunces, Hanken Grotesk et JetBrains Mono.</p>`
       }
